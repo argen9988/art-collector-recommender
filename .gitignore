@@ -19,3 +19,6 @@ outbox/
 docs/email-draft-to-director.md
 lazy-pack/reports/*.json
 lazy-pack/reports/*.log
+
+# new-project：個資與帳密不進 git
+private/

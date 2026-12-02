@@ -7,6 +7,8 @@
 - 歸屬：公司
 - 完整紀錄位置：`D:\Dev\project-records\company\art-collector-recommender\`
 - 推送：自動
+- 開工同步：自動
+- 去識別化：開
 
 ## 可以放哪幾台
 - 全部
